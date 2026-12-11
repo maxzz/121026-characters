@@ -1,0 +1,54 @@
+Using this character as the reference, create a 2D animation sprite sheet for a game.
+Action: "sharp nervous idle at rest, standing in place, with abrupt jerky micro-movements and two quick sword re-grips; feet planted, no walking, no attack"
+
+Show one continuous action in 4 columns × 4 rows, 16 frames in total.
+
+[Idle action beats, in time order left to right, top row to bottom row]
+- Frames 1-3: exactly her reference resting pose: standing still, long blonde wavy hair over her right side, purple and gold armor, cream cloth skirt, left hand resting on the pommel of the wavy sword planted point-down beside her. Body almost frozen, only a tiny held breath.
+- Frame 4: SHARP snap: her head jerks a few degrees to her left, shoulders twitch up, hair strands jump to a new position in one step. No smooth drift.
+- Frames 5-7: FIRST RE-GRIP: her left hand abruptly lifts off the pommel, fingers open for one frame hovering just above the grip, wrist flicks sharply, then she grabs the grip lower and tighter; the sword tilts a few degrees and its tip lifts a little off the ground, then plants back down. The hand never moves far from the sword - no wide arm extension, elbow stays bent close to her body. Quick, decisive. Head stays snapped to the side, stare fixed.
+- Frames 8-10: freeze again, then another sharp twitch: chin dips abruptly, free right hand fingers flex and curl once in a sharp tick, hair and cream skirt cloth snap/jump a few pixels to the opposite side, shoulders drop in one step. Alert, impatient idle.
+- Frames 11-13: SECOND RE-GRIP: left hand releases, shakes once with a sharp wrist flick close to the pommel, slides up and re-grabs the pommel firmly from above; sword lifts slightly and settles point-down in exactly the same spot as frame 1. Elbow snaps straight. Head snaps back toward the viewer in one step.
+- Frames 14-16: settle back into the exact frame 1 resting pose and hold it still, ready to loop seamlessly back to frame 1. Last frames differ from frame 1 by almost nothing.
+
+[Character identity - keep identical in every frame]
+- Same woman: long wavy blonde hair, stern face, purple plate armor with gold trim, cream and gold cloth hanging from the waist to the knees, purple greaves with gold knee armor, gold-trimmed shoes.
+- Same wavy (flame-blade) silver sword with gold crossguard, held point-down in her left hand at her side in every frame - never raised, never swung, never disappearing.
+- Same 3/4 standing view as the reference, facing slightly to the viewer's left. Feet stay planted in the same spot in all 16 frames; weight does not shift from foot to foot.
+
+[Motion quality: VERY sharp and jerky]
+- Stepped, snappy animation: poses hold still, then jump to the next pose in a single abrupt tick. No slow ease-in, no soft drifting, no gentle breathing sway, no smooth interpolation between poses.
+- Head turns, shoulder twitches, hair jumps, cloth snaps and hand movements are small in amplitude but sudden and crisp - like a nervous, alert warrior who cannot stand still.
+- Between the two re-grips she is clearly frozen for a few frames.
+- The re-grips are the biggest movement: hand visibly leaves the pommel, opens, flicks, and re-grabs - readable at sprite size, but the sword stays close to her side and inside her cell.
+
+[Sprite sheet spec]
+- Square canvas
+- 4 columns × 4 rows, 16 frames in total
+- All 16 cells exactly the same size
+- At least 10 px of margin on every side of each cell
+- No borders, grid lines, numbers, letters, symbols or UI at all
+- One plain solid pure green background (#00FF00), perfectly flat and clean, the same in every frame - no shadows, no glow, no vignette, no texture, no mottling, no gradient on the background. The character herself contains no green at all.
+- Frames in time order: left to right, top row to bottom row
+
+[Most important: fixed size and position]
+- The character fills most of each cell's height (head just below the top margin, feet and sword tip just above the bottom margin), like the reference image fills its frame
+- The same character scale in all 16 frames
+- No camera zoom in or out
+- The ground line under the feet fixed at the same height
+- The character's centre does not move much from one frame to the next
+- Change the pose only as much as the motion needs
+
+[Most important: everything inside its cell]
+- Hair, clothes, arms and legs, weapons, props, effects, afterimages and particles all stay inside their own cell
+- Nothing spills into the next cell
+- Nothing enters the 10 px safety margin
+- Even when the action gets bigger, do not shrink the character to make it fit
+- If needed, tone down effects and arm swings so they stay in the cell
+- Her long hair and the long wavy sword must fit fully inside each cell in every frame, including the re-grip frames
+
+[Drawing]
+- A clear silhouette that reads well as a 2D game sprite
+- Motion that flows naturally from frame to frame
+- Not a single illustration: unbroken continuity as animation material comes first
+- The same detail, line, colour and shading in every frame
