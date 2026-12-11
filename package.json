@@ -1,13 +1,12 @@
 {
-  "name": "121026-characters",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "packageManager": "pnpm@10.28.2"
+    "name": "121026-characters",
+    "description": "Test characters generation skill",
+    "version": "1.0.0",
+    "license": "MIT",
+    "author": "Max Zakharzhevskiy",
+    "main": "index.js",
+    "keywords": [],
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    }
 }
